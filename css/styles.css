@@ -90,13 +90,13 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .logo {
-    height: 60px;
+    height: 76px;
     border-radius: 8px;
     transition: height 0.4s ease;
 }
 
 .nav.scrolled .logo {
-    height: 45px;
+    height: 58px;
 }
 
 .nav-links {
@@ -1259,7 +1259,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .footer-logo {
-    height: 50px;
+    height: 120px;
     border-radius: 8px;
     margin-bottom: 3rem;
 }
@@ -1448,11 +1448,11 @@ h1, h2, h3, h4, h5, h6 {
     }
 
     .logo {
-        height: 40px;
+        height: 52px;
     }
 
     .nav.scrolled .logo {
-        height: 35px;
+        height: 46px;
     }
 
     .section {
