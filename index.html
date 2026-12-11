@@ -125,12 +125,17 @@
             .hero-strapline { font-size: 1rem !important; }
             .hero-description { font-size: 0.9rem !important; margin-bottom: 1.2rem !important; }
             .hero-established { font-size: 0.65rem !important; margin-bottom: 1rem !important; }
-            #heroLogo { width: 160px !important; margin-bottom: 0.8rem !important; }
+            #heroLogo { width: 210px !important; margin-bottom: 0.8rem !important; }
         }
         @media (max-width: 1024px) {
             .hero-cta { justify-content: center; }
             #heroLogo { display: block; margin-left: auto; margin-right: auto; }
         }
+
+        /* Hero buttons: smaller and quieter (chairperson, 11 Dec) */
+        .hero-cta .btn { font-size: 0.68rem !important; letter-spacing: 1.5px !important; padding: 0.65rem 1.6rem !important; }
+        .hero-cta .btn-gold { box-shadow: 0 2px 8px rgba(255, 191, 0, 0.2) !important; }
+        .hero-cta .btn-outline { border: 1px solid rgba(255,255,255,0.3) !important; color: rgba(255,255,255,0.85) !important; }
 
         /* Hero: foundation name as the big H1 */
         .hero-established {
@@ -269,11 +274,10 @@
             <div style="position: absolute; top: -30%; right: -20%; width: 50%; height: 100%; background: radial-gradient(ellipse, rgba(255,255,255,0.03) 0%, transparent 55%); pointer-events: none;"></div>
             <!-- Linen texture -->
             <div style="position: absolute; inset: 0; pointer-events: none; background-image: repeating-linear-gradient(0deg, rgba(255,255,255,0.07) 0px, rgba(255,255,255,0.07) 1px, transparent 1px, transparent 4px), repeating-linear-gradient(90deg, rgba(255,255,255,0.07) 0px, rgba(255,255,255,0.07) 1px, transparent 1px, transparent 4px);"></div>
-            <img id="heroLogo" src="images/jkof-logo-uk.jpg" alt="JKOF Logo" style="position: relative; z-index: 1; width: 240px; height: auto; border-radius: 16px; margin-bottom: 1rem; transition: opacity 0.5s ease, transform 0.5s ease;">
+            <img id="heroLogo" src="images/jkof-logo-uk.jpg" alt="JKOF Logo" style="position: relative; z-index: 1; width: 300px; height: auto; border-radius: 16px; margin-bottom: 1.2rem; transition: opacity 0.5s ease, transform 0.5s ease;">
             <p class="hero-established" style="position: relative; z-index: 1; margin-bottom: 0.8rem;">Established October 2026</p>
             <h1 class="hero-foundation-name" style="position: relative; z-index: 1; margin-bottom: 0.8rem;">James Kenechukwu Onwubalili Foundation <span style="font-size: 0.6em; opacity: 0.7;">(UK)</span></h1>
-            <p class="hero-strapline" style="position: relative; z-index: 1; margin-bottom: 1.2rem;">Empowerment for Change</p>
-            <p class="hero-description" style="position: relative; z-index: 1; margin-bottom: 1.5rem;">Honouring a legacy of academic excellence by eliminating financial barriers to education for brilliant young minds in the UK and Nigeria.</p>
+            <p class="hero-description" style="position: relative; z-index: 1; margin-bottom: 1.5rem;">Honouring a legacy of academic excellence by eliminating financial barriers to education for brilliant young minds in the United Kingdom and Southern Nigeria.</p>
             <div class="hero-cta" style="display: flex; gap: 1rem; flex-wrap: wrap; position: relative; z-index: 1;">
                 <a href="donate.html" class="btn btn-gold">Support a Student</a>
                 <a href="about.html" class="btn btn-outline">Learn More</a>
@@ -282,20 +286,6 @@
         <div class="hero-image" style="position: relative;">
             <img src="https://storage.googleapis.com/msgsndr/efbrHmHYWZ6RVRTnWxVu/media/69875c08d017c3e29511f111.jpg" alt="Dr. James Kenechukwu Onwubalili">
             <div class="hero-photo-caption">Dr. J.K. Onwubalili MD FRCP</div>
-        </div>
-    </section>
-
-    <!-- Quote Section -->
-    <section style="background: linear-gradient(135deg, #1d5c40 0%, #2a6e4e 50%, #1a4f38 100%); padding: 6rem 4rem; text-align: center; position: relative; overflow: hidden;">
-        <!-- Subtle radial glow -->
-        <div style="position: absolute; top: -50%; left: -20%; width: 70%; height: 200%; background: radial-gradient(ellipse, rgba(255,191,0,0.06) 0%, transparent 70%); pointer-events: none;"></div>
-        <div style="position: absolute; bottom: -30%; right: -10%; width: 50%; height: 150%; background: radial-gradient(ellipse, rgba(255,255,255,0.04) 0%, transparent 60%); pointer-events: none;"></div>
-        <!-- Visible grain texture -->
-        <div style="position: absolute; inset: 0; pointer-events: none; background-image: repeating-linear-gradient(0deg, rgba(255,255,255,0.07) 0px, rgba(255,255,255,0.07) 1px, transparent 1px, transparent 4px), repeating-linear-gradient(90deg, rgba(255,255,255,0.07) 0px, rgba(255,255,255,0.07) 1px, transparent 1px, transparent 4px);"></div>
-        <div style="position: relative; z-index: 1;">
-            <h2 style="font-family: var(--serif); font-size: 2.4rem; font-weight: 700; color: var(--gold); margin-bottom: 1.5rem;">Our Mission</h2>
-            <div style="width: 60px; height: 3px; background: var(--gold); margin: 0 auto 1.5rem;"></div>
-            <p style="font-family: var(--serif); font-size: 1.5rem; font-weight: 300; font-style: italic; line-height: 1.6; color: rgba(255,255,255,0.95); max-width: 900px; margin: 0 auto;">To expand access to educational opportunities through scholarships, grants and institutional partnerships; alleviate poverty through skills development and empowerment initiatives; and promote men&rsquo;s health through education, awareness and strategic partnerships.</p>
         </div>
     </section>
 
@@ -418,7 +408,7 @@
                     <p style="font-family: var(--sans); font-size: 0.85rem; color: rgba(255,255,255,0.5); letter-spacing: 0.5px;">Enugu State, Nigeria</p>
                 </div>
                 <div style="padding: 2rem 0 2rem 2rem; border-bottom: 1px solid rgba(255,255,255,0.15);">
-                    <h3 style="font-family: var(--serif); font-size: 1.5rem; font-weight: 400; color: #fff; margin-bottom: 0.4rem;">Ebenezer Secondary School</h3>
+                    <h3 style="font-family: var(--serif); font-size: 1.5rem; font-weight: 400; color: #fff; margin-bottom: 0.4rem;">Ebenezer Unity Secondary School</h3>
                     <p style="font-family: var(--sans); font-size: 0.85rem; color: rgba(255,255,255,0.5); letter-spacing: 0.5px;">Ogidi, Anambra State</p>
                 </div>
                 <div style="padding: 2rem 2rem 2rem 0; border-bottom: 1px solid rgba(255,255,255,0.15);">
