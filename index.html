@@ -137,6 +137,12 @@
         .hero-cta .btn-gold { box-shadow: 0 2px 8px rgba(255, 191, 0, 0.2) !important; }
         .hero-cta .btn-outline { border: 1px solid rgba(255,255,255,0.3) !important; color: rgba(255,255,255,0.85) !important; }
 
+        /* What We Do: stack on smaller screens */
+        @media (max-width: 900px) {
+            .wwd-grid { grid-template-columns: 1fr !important; gap: 2rem !important; text-align: center !important; }
+            .what-we-do { padding: 4rem 1.5rem !important; }
+        }
+
         /* Hero: foundation name as the big H1 */
         .hero-established {
             font-family: var(--sans);
@@ -287,6 +293,27 @@
             <img src="https://storage.googleapis.com/msgsndr/efbrHmHYWZ6RVRTnWxVu/media/69875c08d017c3e29511f111.jpg" alt="Dr. James Kenechukwu Onwubalili">
             <div class="hero-photo-caption">Dr. J.K. Onwubalili MD FRCP</div>
         </div>
+    </section>
+
+    <!-- What We Do: short summary of the three charitable objects (replaces the standalone Mission band; chairperson, 11 Dec) -->
+    <section class="what-we-do" style="background: linear-gradient(135deg, #1d5c40 0%, #2a6e4e 50%, #1a4f38 100%); padding: 5rem 4rem; text-align: center;">
+        <h2 style="font-family: var(--serif); font-size: 2.2rem; font-weight: 700; color: var(--gold); margin-bottom: 1rem;">What We Do</h2>
+        <div style="width: 60px; height: 3px; background: var(--gold); margin: 0 auto 3rem;"></div>
+        <div class="wwd-grid" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 3rem; max-width: 1100px; margin: 0 auto 2.5rem; text-align: left;">
+            <div>
+                <h3 style="font-family: var(--serif); font-size: 1.5rem; font-weight: 700; color: #fff; margin-bottom: 0.7rem;">Education</h3>
+                <p style="font-size: 1rem; line-height: 1.75; color: rgba(255,255,255,0.85);">Scholarships, bursaries and grants for young people and students in the London boroughs of Tower Hamlets, Enfield and Haringey, and in Southern Nigeria.</p>
+            </div>
+            <div>
+                <h3 style="font-family: var(--serif); font-size: 1.5rem; font-weight: 700; color: #fff; margin-bottom: 0.7rem;">Empowerment</h3>
+                <p style="font-size: 1rem; line-height: 1.75; color: rgba(255,255,255,0.85);">Grants, skills training and support for individuals and families in financial hardship in Southern Nigeria.</p>
+            </div>
+            <div>
+                <h3 style="font-family: var(--serif); font-size: 1.5rem; font-weight: 700; color: #fff; margin-bottom: 0.7rem;">Men&rsquo;s Health</h3>
+                <p style="font-size: 1rem; line-height: 1.75; color: rgba(255,255,255,0.85);">Education and awareness on men&rsquo;s health, particularly for men in BAME communities in the United Kingdom and disadvantaged men in Southern Nigeria.</p>
+            </div>
+        </div>
+        <a href="about.html#objects" style="font-family: var(--sans); font-size: 0.8rem; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: var(--gold); border-bottom: 1px solid rgba(255,191,0,0.5); padding-bottom: 2px;">Read the Charity&rsquo;s Objectives &rarr;</a>
     </section>
 
     <!-- Story Section -->
