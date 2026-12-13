@@ -137,6 +137,9 @@
         .hero-cta .btn-gold { box-shadow: 0 2px 8px rgba(255, 191, 0, 0.2) !important; }
         .hero-cta .btn-outline { border: 1px solid rgba(255,255,255,0.3) !important; color: rgba(255,255,255,0.85) !important; }
 
+        /* Purpose statement: same font and size for both paragraphs; smaller on phones */
+        @media (max-width: 600px) { .purpose-text { font-size: 1.12rem !important; } }
+
         /* What We Do: stack on smaller screens */
         @media (max-width: 900px) {
             .wwd-grid { grid-template-columns: 1fr !important; gap: 2rem !important; text-align: center !important; }
@@ -298,8 +301,8 @@
     <!-- Purpose statement: chairperson's wording, 11 Dec 2026 (honour line, then version of Option 1 vision, per her call); replaces the standalone Mission band -->
     <section class="what-we-do" style="background: linear-gradient(135deg, #1d5c40 0%, #2a6e4e 50%, #1a4f38 100%); padding: 5rem 4rem; text-align: center;">
         <div style="width: 60px; height: 3px; background: var(--gold); margin: 0 auto 2rem;"></div>
-        <p style="font-family: var(--serif); font-size: 1.7rem; font-weight: 600; line-height: 1.5; color: #fff; max-width: 900px; margin: 0 auto 1.4rem;">The Foundation was established in honour of Dr JK Onwubalili (1947&ndash;2017), Consultant Physician and Nephrologist.</p>
-        <p style="font-family: var(--serif); font-size: 1.45rem; font-weight: 300; font-style: italic; line-height: 1.6; color: rgba(255,255,255,0.9); max-width: 900px; margin: 0 auto 2.2rem;">The Foundation is passionate about the sustainable alleviation of youth education inequalities, elimination of socio-economic barriers and enhanced awareness on men&rsquo;s health care.</p>
+        <p class="purpose-text" style="font-family: var(--serif); font-size: 1.35rem; font-weight: 700; line-height: 1.6; color: #fff; max-width: 900px; margin: 0 auto 1.2rem;">The Foundation was established in honour of Dr JK Onwubalili <span style="white-space: nowrap;">(1947-2017),</span> Consultant Physician and Nephrologist.</p>
+        <p class="purpose-text" style="font-family: var(--serif); font-size: 1.35rem; font-weight: 400; line-height: 1.6; color: #fff; max-width: 900px; margin: 0 auto 2.2rem;">The Foundation is passionate about the sustainable alleviation of youth education inequalities, elimination of socio-economic barriers and enhanced awareness on men&rsquo;s health care.</p>
         <a href="about.html#objects" style="font-family: var(--sans); font-size: 0.8rem; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: var(--gold); border-bottom: 1px solid rgba(255,191,0,0.5); padding-bottom: 2px;">Read the Charity&rsquo;s Objectives &rarr;</a>
     </section>
 
